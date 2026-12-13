@@ -72,7 +72,7 @@ I enjoy interacting with people, and I am often surprised by the tangents that g
 ## Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Yesy01&bg_color=00000000&color=ffab00&line=ffab00&point=c9d1d9&area=true&hide_border=true" alt="GitHub activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yesy01&bg_color=00000000&color=ffab00&line=ffab00&point=c9d1d9&area=true&hide_border=true&days=90" alt="GitHub activity graph" />
 </p>
 
 ## Contribution Snake
