@@ -10,14 +10,13 @@
 
 ## About Me
 
-I am building a personal corner of the world that feels deliberate: minimal where it should be, expressive where it matters, and sharp enough to reflect how I actually think.
+I am building a personal corner of the world that feels deliberate.
 
-My interests sit at the intersection of intentional web experiences, applied cryptography, and decentralized systems. I care deeply about clarity, and I am currently exploring quite a lot as I refine the questions, problems, and areas I want to pursue more seriously.
+My interests sit at the intersection of intentional web experiences, applied cryptography, decentralized systems, anonymous credentials and the systems that underpin digital trust. I care deeply about clarity, and I am currently exploring quite a lot as I refine the questions, problems, and areas I want to pursue more seriously.
 
 I enjoy interacting with people, and I am often surprised by the tangents that great conversations can take. A lot of what I am doing right now is exploring, learning, and becoming more honest about what I want to build.
 
 <p>
-  <img src="https://img.shields.io/badge/BUILDING-Stronger%20Solutions%20to%20PKI-2C2C2C?style=for-the-badge&logo=letsencrypt&logoColor=FFAB00&labelColor=111827" alt="Building stronger solutions to PKI" />
   <img src="https://img.shields.io/badge/LEARNING-Rust%20%2B%20ZKPs-2C2C2C?style=for-the-badge&logo=rust&logoColor=FFAB00&labelColor=111827" alt="Learning Rust and zero-knowledge proofs" />
   <img src="https://img.shields.io/badge/COLLABORATING-Hackathons%20%2B%20Research-2C2C2C?style=for-the-badge&logo=github&logoColor=FFAB00&labelColor=111827" alt="Collaborating on hackathons and independent research" />
 </p>
@@ -26,6 +25,16 @@ I enjoy interacting with people, and I am often surprised by the tangents that g
 - Ask me about cryptography, finance, real estate, and agriculture.
 - Pronouns: **she/her**.
 - Fun fact: **I am human too.**
+
+## Selected work
+
+- [Monarch](https://github.com/Yesy01/Monarch-System-Resource-Manager--DesktopApp) lets me see what my Mac is doing, from individual CPU cores to running processes.
+- [Blockchain](https://github.com/Yesy01/Blockchain) is where I worked through transaction validation and competing chains in Java.
+- [IssueAtlas](https://github.com/Yesy01/IssueAtlas-Public-Issue-Tracker--Cloud-deployment-SAAS) is a map-based public issue tracker we built for a cloud computing course.
+
+My [undergraduate thesis](https://yesiratsanni.com/research/#anonymous-credentials-thesis) explores how people can access online services while preserving their privacy.
+
+[Website](https://yesiratsanni.com/) · [Email](mailto:hello@yesiratsanni.com) · [LinkedIn](https://www.linkedin.com/in/yesiratadesolasanni/)
 
 ## Tech Stack
 
@@ -56,23 +65,8 @@ I enjoy interacting with people, and I am often surprised by the tangents that g
   <a href="https://tiktok.com/@yesiratsanni"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://youtube.com/@theyesiratsanni"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://pinterest.com/@YesiratSanni"><img src="https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" /></a>
-  <a href="https://yesy01.github.io/YesiratSanni/"><img src="https://img.shields.io/badge/Portfolio-2C2C2C?style=for-the-badge&logo=googlechrome&logoColor=FFAB00" alt="Portfolio" /></a>
-  <a href="mailto:theyesiratsanni@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-## GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Yesy01&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&title_color=ffab00&icon_color=ffab00&hide_border=true&bg_color=00000000" alt="GitHub repository statistics" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Yesy01&layout=compact&hide=Makefile&theme=tokyonight&title_color=ffab00&icon_color=ffab00&hide_border=true&bg_color=00000000&langs_count=8" alt="Most used languages across visible repositories" />
-</p>
-
-<p align="center"><sub>Language percentages reflect code volume across visible repositories, not proficiency.</sub></p>
-
-## Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yesy01&bg_color=00000000&color=ffab00&line=ffab00&point=c9d1d9&area=true&hide_border=true&days=90" alt="GitHub activity graph" />
+  <a href="https://yesiratsanni.com/"><img src="https://img.shields.io/badge/Portfolio-2C2C2C?style=for-the-badge&logo=googlechrome&logoColor=FFAB00" alt="Portfolio" /></a>
+  <a href="mailto:hello@yesiratsanni.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ## Contribution Snake
